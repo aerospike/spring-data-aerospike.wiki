@@ -21,9 +21,11 @@ Spring Data for Aerospike is an open source community Spring project. You can co
 
 
 ## Tutorials
-### Modern Tutorial
+### Modern Spring Data Demo
 An up to date tutorial at [aerospike-community/spring-data-aerospike-demo](https://github.com/aerospike-community/spring-data-aerospike-demo) shows how to setup `spring-data-aerospike` in a Spring Boot application.
 
-### Original Tutorial
+### Original Spring Boot Example
 The original [aerospike-examples/spring-boot-example](https://github.com/aerospike-examples/spring-boot-example.git) tutorial (from 2017) described how to use Spring Data for Aerospike, Spring MVC and Spring Boot. See the tutorial's [wiki](https://github.com/aerospike-examples/spring-boot-example/wiki) for more details.
 
+### Original Spring Session Aerospike Example
+The original [aerospike-examples/spring-session-aerospike](https://github.com/aerospike-examples/spring-session-aerospike.git) example from 2017.
